@@ -30,14 +30,14 @@ window.CONFIG = {
   //         Ex.: 55 (Brasil) + 31 (DDD) + 985657116 -> "5531985657116"
   // mensagem: texto que já vem pré-preenchido quando a pessoa abre o WhatsApp.
   whatsapp: {
-    numero: "5532998686396",
+    numero: "5515976046716",
     mensagem: "Olá! Confirmo minha presença no aniversário de 15 anos da Alice."
   },
 
   // ----- LOCALIZAÇÃO (BOTÃO MAPA) ----------------------------------------
   // Link completo do Google Maps. Abra o local no Maps, clique em "Compartilar"
   // -> "Copiar link" e cole aqui (mantenha as aspas).
-  mapa: "https://maps.app.goo.gl/8QYUG5JQoy4wfnB57",
+  mapa: "https://maps.app.goo.gl/Dp6ozTZ5ckKTctiG8",
 
   // ----- QUAIS TELAS APARECEM --------------------------------------------
   // video:     true  -> toca o vídeo (assets/video.mp4) depois da abertura.
@@ -60,8 +60,8 @@ window.CONFIG = {
   // chave: é exatamente o texto que será copiado quando o convidado clicar.
   // posicao: ajuste pelo editor visual (?editor=1), escolhendo “PIX (copiar chave)”.
   pix: {
-    ativo: false,
-    chave: "000",
+    ativo: true,
+    chave: "53668477884",
     posicao: {"left":16.8,"top":64.0,"width":66.0,"height":8.2}
   },
 
@@ -89,9 +89,9 @@ window.CONFIG = {
   // mostrarTexto: true mostra “Voltar”; false deixa apenas a área clicável.
   // A posição pode ser alterada no editor ?editor=1.
   botoesVoltar: {
-    presentes: { mostrarTexto:false, posicao: {"left":30.538655026956867,"top":89.81404077222113,"width":38.43770280051917,"height":5.383422247823274} },
-    dresscode: { mostrarTexto:false, posicao: {"left":32.73515312999201,"top":89.30207112158331,"width":35.13100913538339,"height":5.539700155142725} },
-    manual: { mostrarTexto:false, posicao: {"left":32.53065220646965,"top":87.9211660998176,"width":34.10862931809106,"height":5.309555171188598} }
+    presentes: { mostrarTexto:false, posicao: {"left":30.538655026956867,"top":87.8577727418507,"width":38.43770280051917,"height":5.383422247823274} },
+    dresscode: { mostrarTexto:false, posicao: {"left":24.556239391972838,"top":81.47699022059135,"width":49.85304762380191,"height":5.654773195839179} },
+    manual: { mostrarTexto:false, posicao: {"left":32.53065220646965,"top":86.19504415084008,"width":36.15335775259585,"height":5.424636991395291} },
   },
 
   // ----- POSIÇÃO DOS BOTÕES NA TELA PRINCIPAL ----------------------------
